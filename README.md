@@ -1,0 +1,103 @@
+# Mycelium Atlas
+
+**See your organisation the way an attacker does.**
+
+Every organisation knows its assets and the controls that protect them.
+What is far harder to see is how those pieces fit together once an
+attacker gets in: which systems lead to which, where a single weakness
+opens the way to everything behind it, and which defences actually stand
+in the way. Like the mycelium beneath a forest floor, these connections
+are hidden until you map them.
+
+Mycelium Atlas is a threat modelling and attack path simulation tool
+that maps them. Build a model of your organisation, let thousands of
+simulated attacks propagate through it, and see where the critical paths
+run and which mitigations reduce the risk most.
+
+> Mycelium Atlas is under active development. Preview builds are
+> published here under **Releases** to showcase its progress.
+
+![A model of a fictional retail company on the canvas, with the most common attack route highlighted step by step from the IT administrator to the backup storage](images/hero.png)
+
+## Why it matters
+
+- **Understand how attacks unfold.** Follow an intrusion step by step,
+  from the first foothold to the assets that matter, and see how one
+  compromise leads to the next.
+- **Investigate how far an attacker could spread.** Start from a
+  realistic entry point, such as a phished account or a planted device,
+  and see which systems are within reach, and how quickly.
+- **Justify where to act.** Compare mitigations on the same model and
+  show which ones cut the critical paths, with results that can be
+  repeated and checked.
+- **Decide with a clear picture.** Turn a complex environment into a few
+  plain answers: what is most at risk, how it would be reached, and what
+  would stop it.
+
+## From model to mitigation
+
+**Model your environment.** Describe your networks, devices, software and
+people with ready-made templates, then mark the assets that matter most,
+with their confidentiality, integrity and availability importance. Every
+connection is checked as you build, so the model stays valid as it
+grows. If you would rather not start from a blank page, realistic use
+cases, some based on publicly reported incidents, give you a model to
+explore and adapt.
+
+![Connectors on a workstation, each lettered by what it joins: N for a network, S for a user's sign-in, A for an administrator's sign-in](images/handles.png)
+
+**Simulate the attacker.** Place an attacker at realistic entry points
+and run thousands of simulated attacks. Each one propagates through your
+systems step by step, showing how likely every critical asset is to be
+compromised, and how quickly.
+
+**Find the critical paths.** Follow the routes attackers take most often,
+directly on your model, and identify the bottlenecks and critical points
+they depend on. These are often where defence pays off most.
+
+**Reduce the risk.** Evaluate different mitigation techniques by changing
+a control and comparing the outcome with the earlier run. You can see
+which measures cut the attacker off, and apply mitigations where they
+are most effective.
+
+![Results after tightening one firewall rule, compared with the earlier run: the share of simulated attacks reaching the backup storage within a year falls from 8.9 % to 3.7 %](images/compare.png)
+
+## Transparent by design
+
+Every default value in the models is a documented assumption, listed
+with its meaning and where it comes from, and can be changed to match your own
+environment. Simulations are seeded, so the same model and settings give
+the same results, and a comparison can be repeated by anyone who has the
+model. Results describe the model you built: they show how its parts
+interact, rather than predict a real incident.
+
+## Built on existing research
+
+Mycelium Atlas builds on the open-source
+[Meta Attack Language (MAL)](https://mal-lang.org) and its coreLang,
+developed through research at KTH Royal Institute of Technology, which
+define how attacks progress across common IT systems. Everything runs on
+your own machine, with no accounts, no cloud service and no network
+access, so your models never leave your hands.
+
+## Looking ahead
+
+Next on the way are **MITRE ATT&CK®** labels on attack steps, so that
+simulated paths can be read in the terms used for real incidents, and
+deeper exploration of attack paths. Further ahead, mitigations will be
+mapped to **NIST SP 800-53** security controls, and attackers will be
+modelled from both outside and inside the organisation. See the
+[roadmap](ROADMAP.md) for the full picture.
+
+## Releases
+
+Preview builds are available under [Releases](../../releases) as portable
+packages: extract and run, with no installation required. Each release
+lists the platforms it supports. As previews, they may lack features and
+change between versions.
+
+## Acknowledgements
+
+With thanks to KTH Royal Institute of Technology for the research and
+open-source work around MAL on which this project builds. MITRE ATT&CK®
+is a registered trademark of The MITRE Corporation.
