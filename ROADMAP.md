@@ -17,9 +17,10 @@ modeller.
 - High-value assets, attackers and entry points; results per asset and
   the critical attack path.
 
-## Beta — in progress
+## Beta — features complete, being finished
 
-Making results easier to explore, explain and compare.
+Making results easier to explore, explain and compare. Everything below
+is in the latest preview; the Beta itself follows after final testing.
 
 - **Realistic use cases**, including larger models based on publicly
   reported incidents.
@@ -39,6 +40,8 @@ A complete tool for everyday threat modelling work.
 
 - **Outsider and insider attackers**, with configurable skill and
   resources.
+- **Organisation-wide assumptions**, set in one place and adjusted per
+  object.
 - **Reports** to share findings, and export of attack paths to the
   ATT&CK Navigator.
 - **MITRE D3FEND™ information** on defensive techniques, alongside the

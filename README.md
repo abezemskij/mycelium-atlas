@@ -55,10 +55,18 @@ compromised, and how quickly.
 directly on your model, and identify the bottlenecks and critical points
 they depend on. These are often where defence pays off most.
 
+**Explore the alternatives.** Attacks do not all take the same way in.
+Step through every route the simulated attacks took to an asset, see how
+often each was used and where it parts from the most common one, and
+replay any of them step by step on the model.
+
+![Results for a fictional retail company: the routes the simulated attacks took to one asset, each with its share of the attacks, its median time and where it first differs from the most common route](images/routes.png)
+
 **Reduce the risk.** Evaluate different mitigation techniques by changing
 a control and comparing the outcome with the earlier run. You can see
 which measures cut the attacker off, and apply mitigations where they
-are most effective.
+are most effective. When the most common route changes, the comparison
+says where it now goes instead.
 
 **Weigh the risks.** For each high-value asset, see how likely an attack
 is to succeed and what it would cost in confidentiality, integrity and
@@ -66,12 +74,18 @@ availability, on a heat map and a likelihood and impact matrix, and see
 how a change moves them.
 
 **See the whole attack.** The attack view lays out every step an attacker
-could take, grouped by the asset it targets. Zoomed out, it shows which
-assets lead to which; zoom in, and each block opens to the individual
-attack steps. It can narrow down to what the attacker can reach, or to
-the route a simulation found.
+could take, grouped by the asset it targets. It opens on an overview of
+which assets lead to which; open an asset, and its attack steps appear,
+grouped by **MITRE ATT&CK®** tactic and technique where they have been
+mapped. A route found by the simulation can be laid over it, numbered in
+the order the attacker took it.
 
-![The attack view of a fictional software company: forty asset blocks, each naming its asset and how many attack steps it holds, with the lines between them showing which assets lead to which](images/attack.png)
+**Read it in ATT&CK terms.** Attack steps carry ATT&CK Enterprise labels,
+reviewed by hand, so a simulated path can be read in the terms used to
+describe real incidents. Only reviewed labels are shown, and the mapping
+grows with each release.
+
+![The attack view at the tactics level: a help-desk user's attack steps grouped into ATT&CK tactics, from Initial Access to Impact, with the tactic on the simulated route highlighted](images/attack.png)
 
 ![Results after tightening one firewall rule, compared with the earlier run: the share of simulated attacks reaching the backup storage within a year falls from 8.9 % to 3.7 %](images/compare.png)
 
@@ -95,12 +109,12 @@ access, so your models never leave your hands.
 
 ## Looking ahead
 
-Next on the way are **MITRE ATT&CK®** labels on attack steps, so that
-simulated paths can be read in the terms used for real incidents, and
-more ways to explore attack paths. Further ahead, mitigations will be
-mapped to **NIST SP 800-53** security controls, and attackers will be
-modelled from both outside and inside the organisation. See the
-[roadmap](ROADMAP.md) for the full picture.
+Next on the way are **reports** that record a run so others can check
+and repeat it, **attackers of different skill and resources**, and
+organisation-wide **assumptions** set in one place. Further ahead,
+mitigations will be mapped to **NIST SP 800-53** security controls, and
+attackers will be modelled from both outside and inside the
+organisation. See the [roadmap](ROADMAP.md) for the full picture.
 
 ## Releases
 
