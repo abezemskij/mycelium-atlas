@@ -66,7 +66,14 @@ replay any of them step by step on the model.
 a control and comparing the outcome with the earlier run. You can see
 which measures cut the attacker off, and apply mitigations where they
 are most effective. When the most common route changes, the comparison
-says where it now goes instead.
+says where it now goes instead, and every change says whether it is
+beyond the noise of the sampling or within it.
+
+**Ask what if.** For any outcome, try each defence on its routes against
+the same simulated attacks, and see in one chart which ones change it
+most. Apply the one you choose to the model in a single step.
+
+![What if for the backup storage of a fictional retail company: a chart and a table rank the defences on its routes. Four change the outcome beyond the noise; removing SSH from the backup storage cuts the share of simulated attacks reaching it within a year from 3.7 % to 0.0 %](images/whatif.png)
 
 **Weigh the risks.** For each high-value asset, see how likely an attack
 is to succeed and what it would cost in confidentiality, integrity and
@@ -89,6 +96,14 @@ grows with each release.
 
 ![Results after tightening one firewall rule, compared with the earlier run: the share of simulated attacks reaching the backup storage within a year falls from 8.9 % to 3.7 %](images/compare.png)
 
+**Share what you found.** Export a run as an HTML report that opens in
+any browser and prints to PDF: the model, the routes, the results, the
+comparison with an earlier run, the ATT&CK techniques and every setting
+needed to repeat it. Routes can also be exported as layers for the
+MITRE ATT&CK Navigator.
+
+![Part of an HTML report of a run for a fictional retail company: the attack in ATT&CK tactics, from Initial Access to Impact, with the tactics on the most common routes outlined, and a table of the attack steps by tactic](images/report.png)
+
 ## Transparent by design
 
 Every default value in the models is a documented assumption, listed
@@ -109,9 +124,9 @@ access, so your models never leave your hands.
 
 ## Looking ahead
 
-Next on the way are **reports** that record a run so others can check
-and repeat it, **attackers of different skill and resources**, and
-organisation-wide **assumptions** set in one place. Further ahead,
+Next on the way are **attackers of different skill and resources**, a
+**Template Editor** to describe your own devices and systems, and
+**MITRE D3FEND™** information on defensive techniques. Further ahead,
 mitigations will be mapped to **NIST SP 800-53** security controls, and
 attackers will be modelled from both outside and inside the
 organisation. See the [roadmap](ROADMAP.md) for the full picture.
@@ -127,4 +142,5 @@ change between versions.
 
 With thanks to KTH Royal Institute of Technology for the research and
 open-source work around MAL on which this project builds. MITRE ATT&CK®
-is a registered trademark of The MITRE Corporation.
+is a registered trademark and MITRE D3FEND™ a trademark of The MITRE
+Corporation.
