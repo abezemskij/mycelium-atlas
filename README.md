@@ -14,8 +14,8 @@ that maps them. Build a model of your organisation, let thousands of
 simulated attacks propagate through it, and see where the critical paths
 run and which mitigations reduce the risk most.
 
-> Mycelium Atlas is under active development. Preview builds are
-> published here under **Releases** to showcase its progress.
+> **The Beta is out.** Mycelium Atlas is under active development towards
+> version 1.0; the Beta is available here under **Releases**.
 
 ![A model of a fictional retail company on the canvas, with the most common attack route highlighted step by step from the IT administrator to the backup storage](images/hero.png)
 
@@ -133,10 +133,10 @@ organisation. See the [roadmap](ROADMAP.md) for the full picture.
 
 ## Releases
 
-Preview builds are available under [Releases](../../releases) as portable
-packages: extract and run, with no installation required. Each release
-lists the platforms it supports. As previews, they may lack features and
-change between versions.
+The Beta and the earlier previews are available under
+[Releases](../../releases) as portable packages: extract and run, with no
+installation required. Each release lists the platforms it supports.
+Features and files may change before version 1.0.
 
 ## Acknowledgements
 
